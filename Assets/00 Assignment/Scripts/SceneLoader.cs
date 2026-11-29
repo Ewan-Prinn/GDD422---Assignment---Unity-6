@@ -20,4 +20,11 @@ public class SceneLoader : MonoBehaviour
         // Loads Scene 1 in the Scene Index
         SceneManager.LoadSceneAsync(1);
     }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        // Loads the next scene in the scene index (Next Level)
+        Debug.Log("NextLevelTriggerEntered!");
+        SceneManager.LoadSceneAsync(2);
+    }
 }
