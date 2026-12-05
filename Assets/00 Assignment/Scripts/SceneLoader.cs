@@ -25,6 +25,6 @@ public class SceneLoader : MonoBehaviour
     {
         // Loads the next scene in the scene index (Next Level)
         Debug.Log("NextLevelTriggerEntered!");
-        SceneManager.LoadSceneAsync(2);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 }
